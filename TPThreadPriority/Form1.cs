@@ -37,6 +37,7 @@ namespace TPThreadPriority
 
             threadC.Name = "Thread C";
             threadC.Priority = ThreadPriority.Normal;
+
             threadC.Start();
             threadC.Join();
 
